@@ -1,1 +1,2 @@
 # updatenews
+Add github logs
